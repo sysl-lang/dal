@@ -7,12 +7,12 @@ where a program asks for one -- with the rules that move a value between those k
 
 ```
 dependencies {
-  dal { git = "github.com/sysl-lang/dal", version = "0.1.2" }
+  dal { git = "github.com/sysl-lang/dal", version = "0.1.3" }
 }
 ```
 
 The coordinate names the package, `dal`; the module a program imports is `sh.sysl.dal`. It needs
-sysl `0.1.0-alpha.2` or later and depends on nothing but the standard library: the arithmetic
+sysl `0.6.0` or later and depends on nothing but the standard library: the arithmetic
 underneath is `sysl.math.bigint`, `sysl.math.rational` and `sysl.math`'s checked integer operations.
 What this package adds is the *dispatch* -- which kind an operation runs in, what happens at its
 edges, and what kind the answer comes back as.
