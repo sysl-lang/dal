@@ -11,9 +11,9 @@ import sysl.text.{from_utf8, parse_real}
  * read back as an integer -- `1.0`, `1.0e+23`, `-0.0`. A non-finite double is `inf`, `-inf` or `nan`.
  */
 to_string(n: Number) -> string = n match
-    Int(v) -> str(v)
-    Big(v) -> big.to_string(v)
-    Rat(r) -> q.to_string(r)
+    Int(v) -> v.to_string()
+    Big(v) -> v.to_string()
+    Rat(r) -> r.to_string()
     Real(x) -> real_text(x)
 
 impl Display for Number

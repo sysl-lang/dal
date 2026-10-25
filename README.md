@@ -7,7 +7,7 @@ where a program asks for one -- with the rules that move a value between those k
 
 ```
 dependencies {
-  dal { git = "github.com/sysl-lang/dal", version = "0.1.1" }
+  dal { git = "github.com/sysl-lang/dal", version = "0.1.2" }
 }
 ```
 
